@@ -1,10 +1,10 @@
 # CSS issues
 
-**7** open issues (6 labeled for beginners) across **3** active CSS projects.
+**8** open issues (7 labeled for beginners) across **3** active CSS projects.
 
 [CSS quickstart](../../languages/html-css.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/css.xml)
 
-> Updated automatically on **2026-12-20 11:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-21 13:44 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Fork, Commit, Merge - Medium Issue (Bootstrap CSS)](https://github.com/fork-commit-merge/fork-commit-merge/issues/8756) 💬 1 | [fork-commit-merge/fork-commit-merge](https://github.com/fork-commit-merge/fork-commit-merge) | 531 | 🟢 beginner | 2026-12-21 | [📘 guide](https://github.com/fork-commit-merge/fork-commit-merge/blob/HEAD/CONTRIBUTING.md) |
 | [Fork, Commit, Merge - Easy Issue (Vue)](https://github.com/fork-commit-merge/fork-commit-merge/issues/8746) | [fork-commit-merge/fork-commit-merge](https://github.com/fork-commit-merge/fork-commit-merge) | 531 | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/fork-commit-merge/fork-commit-merge/blob/HEAD/CONTRIBUTING.md) |
 | [Fork, Commit, Merge - Easy Issue (Tailwind CSS)](https://github.com/fork-commit-merge/fork-commit-merge/issues/8663) 💬 2 | [fork-commit-merge/fork-commit-merge](https://github.com/fork-commit-merge/fork-commit-merge) | 531 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/fork-commit-merge/fork-commit-merge/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: Motoko](https://github.com/devicons/devicon/issues/1334) 💬 11 | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-15 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
